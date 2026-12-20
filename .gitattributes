@@ -1,0 +1,19 @@
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.toml text eol=lf
+*.txt text eol=lf
+Containerfile text eol=lf
+*.zip binary
+*.pdf binary
+*.docx binary
+*.gz binary
+*.png binary
+.containerignore text eol=lf
+.env.example text eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf
+# Preserve the measured fixture bytes across clones, including original line endings.
+experiment/dataset.json -text whitespace=cr-at-eol
+evaluation/cases.json -text whitespace=cr-at-eol
+requirements.txt -text whitespace=cr-at-eol

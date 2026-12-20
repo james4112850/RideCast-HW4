@@ -1,0 +1,18 @@
+{
+  "browser": "Chrome 158.0.8127.108",
+  "tested_at": "2026-12-20T16:11:51.814Z",
+  "runtime": "Windows",
+  "actions": [
+    "18:00 deadline",
+    "195.98 min drilldown",
+    "JSON download & check",
+    "09:00 detail",
+    "11:00 shift",
+    "gust cache",
+    "reset & single trip",
+    "no feasible candidate",
+    "switch mode & clear history"
+  ],
+  "page_errors": [],
+  "passed": true
+}

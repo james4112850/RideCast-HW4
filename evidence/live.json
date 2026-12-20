@@ -1,0 +1,635 @@
+{
+  "mode": "即時查詢",
+  "turns": [
+    {
+      "clock": "2026-12-21T00:03:56.055574+08:00",
+      "status": "ok",
+      "error_code": "",
+      "answer": "抵達期限為 12/22 18:00，排除 3 個逾時方案。預估降雨暴露最低，同分時刻為 12/22 07:00、12/22 08:00。暴露分數為 0.00 分鐘。",
+      "trip": {
+        "origin": "臺北車站",
+        "destination": "武嶺",
+        "depart": null,
+        "focus": "全部",
+        "date_hint": "2026-12-22"
+      },
+      "elapsed_ms": 10056,
+      "route": {
+        "origin": "臺北車站（臺北市）",
+        "destination": "武嶺（南投縣仁愛鄉）",
+        "km": 288.737,
+        "seconds": 34140.378,
+        "source": "Valhalla／OpenStreetMap（一般機車）"
+      },
+      "weather": null,
+      "trace": [
+        {
+          "階段": "User Input",
+          "內容": "明天從臺北車站到武嶺，07:00 到 11:00，最晚 18:00 抵達"
+        },
+        {
+          "階段": "Decision",
+          "內容": "已取得比較條件，先查路線再規劃候選。"
+        },
+        {
+          "階段": "Tool Call",
+          "內容": "get_route",
+          "起點": "臺北車站",
+          "終點": "武嶺"
+        },
+        {
+          "階段": "Observation",
+          "內容": "Valhalla／OpenStreetMap（一般機車），288.7 km，9 個檢查點。",
+          "HTTP": [
+            {
+              "服務": "Photon",
+              "嘗試": 1,
+              "結果": 200
+            },
+            {
+              "服務": "Photon",
+              "嘗試": 1,
+              "結果": 200
+            },
+            {
+              "服務": "Valhalla",
+              "嘗試": 1,
+              "結果": 200
+            }
+          ]
+        },
+        {
+          "階段": "Decision",
+          "內容": "已取得路線，先檢查候選抵達時間，再為可評分時刻查一批逐時預報。"
+        },
+        {
+          "階段": "Tool Call",
+          "內容": "compare_departures",
+          "開始": "2026-12-22T07:00:00+08:00",
+          "結束": "2026-12-22T11:00:00+08:00",
+          "間隔分鐘": 60,
+          "抵達期限": "2026-12-22T18:00:00+08:00"
+        },
+        {
+          "階段": "Observation",
+          "內容": "5 個候選，逾時 3 個，可評分 2 個。",
+          "來源": "Open-Meteo 逐時預報",
+          "HTTP": [
+            {
+              "服務": "Open-Meteo",
+              "嘗試": 1,
+              "結果": 200
+            }
+          ]
+        },
+        {
+          "階段": "Decision",
+          "內容": "抵達期限為 12/22 18:00，排除 3 個逾時方案。預估降雨暴露最低，同分時刻為 12/22 07:00、12/22 08:00。暴露分數為 0.00 分鐘。"
+        },
+        {
+          "階段": "Final",
+          "內容": "抵達期限為 12/22 18:00，排除 3 個逾時方案。預估降雨暴露最低，同分時刻為 12/22 07:00、12/22 08:00。暴露分數為 0.00 分鐘。",
+          "狀態": "ok"
+        }
+      ],
+      "comparison": {
+        "candidates": [
+          {
+            "departure": "2026-12-22 07:00:00+08:00",
+            "arrival": "2026-12-22 16:29:00+08:00",
+            "exposure_minutes": 0.0,
+            "peak_precipitation_mm": 0.0,
+            "missing_minutes": 0,
+            "status": "ok",
+            "slices": [
+              {
+                "checkpoint": 1,
+                "district": "臺北市中正區",
+                "start": "2026-12-22 07:00:00+08:00",
+                "end": "2026-12-22 08:00:00+08:00",
+                "probability": 0,
+                "weighted_minutes": 0.0
+              },
+              {
+                "checkpoint": 1,
+                "district": "臺北市中正區",
+                "start": "2026-12-22 08:00:00+08:00",
+                "end": "2026-12-22 08:11:08+08:00",
+                "probability": 0,
+                "weighted_minutes": 0.0
+              },
+              {
+                "checkpoint": 2,
+                "district": "桃園市大溪區",
+                "start": "2026-12-22 08:11:08+08:00",
+                "end": "2026-12-22 09:00:00+08:00",
+                "probability": 0,
+                "weighted_minutes": 0.0
+              },
+              {
+                "checkpoint": 2,
+                "district": "桃園市大溪區",
+                "start": "2026-12-22 09:00:00+08:00",
+                "end": "2026-12-22 09:22:15+08:00",
+                "probability": 0,
+                "weighted_minutes": 0.0
+              },
+              {
+                "checkpoint": 3,
+                "district": "新竹縣橫山鄉",
+                "start": "2026-12-22 09:22:15+08:00",
+                "end": "2026-12-22 10:00:00+08:00",
+                "probability": 0,
+                "weighted_minutes": 0.0
+              },
+              {
+                "checkpoint": 3,
+                "district": "新竹縣橫山鄉",
+                "start": "2026-12-22 10:00:00+08:00",
+                "end": "2026-12-22 10:33:23+08:00",
+                "probability": 0,
+                "weighted_minutes": 0.0
+              },
+              {
+                "checkpoint": 4,
+                "district": "苗栗縣獅潭鄉",
+                "start": "2026-12-22 10:33:23+08:00",
+                "end": "2026-12-22 11:00:00+08:00",
+                "probability": 0,
+                "weighted_minutes": 0.0
+              },
+              {
+                "checkpoint": 4,
+                "district": "苗栗縣獅潭鄉",
+                "start": "2026-12-22 11:00:00+08:00",
+                "end": "2026-12-22 11:44:30+08:00",
+                "probability": 0,
+                "weighted_minutes": 0.0
+              },
+              {
+                "checkpoint": 5,
+                "district": "苗栗縣卓蘭鎮",
+                "start": "2026-12-22 11:44:30+08:00",
+                "end": "2026-12-22 12:00:00+08:00",
+                "probability": 0,
+                "weighted_minutes": 0.0
+              },
+              {
+                "checkpoint": 5,
+                "district": "苗栗縣卓蘭鎮",
+                "start": "2026-12-22 12:00:00+08:00",
+                "end": "2026-12-22 12:55:38+08:00",
+                "probability": 0,
+                "weighted_minutes": 0.0
+              },
+              {
+                "checkpoint": 6,
+                "district": "臺中市北屯區",
+                "start": "2026-12-22 12:55:38+08:00",
+                "end": "2026-12-22 13:00:00+08:00",
+                "probability": 0,
+                "weighted_minutes": 0.0
+              },
+              {
+                "checkpoint": 6,
+                "district": "臺中市北屯區",
+                "start": "2026-12-22 13:00:00+08:00",
+                "end": "2026-12-22 14:00:00+08:00",
+                "probability": 0,
+                "weighted_minutes": 0.0
+              },
+              {
+                "checkpoint": 6,
+                "district": "臺中市北屯區",
+                "start": "2026-12-22 14:00:00+08:00",
+                "end": "2026-12-22 14:06:45+08:00",
+                "probability": 0,
+                "weighted_minutes": 0.0
+              },
+              {
+                "checkpoint": 7,
+                "district": "南投縣國姓鄉",
+                "start": "2026-12-22 14:06:45+08:00",
+                "end": "2026-12-22 15:00:00+08:00",
+                "probability": 0,
+                "weighted_minutes": 0.0
+              },
+              {
+                "checkpoint": 7,
+                "district": "南投縣國姓鄉",
+                "start": "2026-12-22 15:00:00+08:00",
+                "end": "2026-12-22 15:17:53+08:00",
+                "probability": 0,
+                "weighted_minutes": 0.0
+              },
+              {
+                "checkpoint": 8,
+                "district": "南投縣仁愛鄉",
+                "start": "2026-12-22 15:17:53+08:00",
+                "end": "2026-12-22 16:00:00+08:00",
+                "probability": 0,
+                "weighted_minutes": 0.0
+              },
+              {
+                "checkpoint": 8,
+                "district": "南投縣仁愛鄉",
+                "start": "2026-12-22 16:00:00+08:00",
+                "end": "2026-12-22 16:29:00+08:00",
+                "probability": 0,
+                "weighted_minutes": 0.0
+              }
+            ]
+          },
+          {
+            "departure": "2026-12-22 08:00:00+08:00",
+            "arrival": "2026-12-22 17:29:00+08:00",
+            "exposure_minutes": 0.0,
+            "peak_precipitation_mm": 0.0,
+            "missing_minutes": 0,
+            "status": "ok",
+            "slices": [
+              {
+                "checkpoint": 1,
+                "district": "臺北市中正區",
+                "start": "2026-12-22 08:00:00+08:00",
+                "end": "2026-12-22 09:00:00+08:00",
+                "probability": 0,
+                "weighted_minutes": 0.0
+              },
+              {
+                "checkpoint": 1,
+                "district": "臺北市中正區",
+                "start": "2026-12-22 09:00:00+08:00",
+                "end": "2026-12-22 09:11:08+08:00",
+                "probability": 0,
+                "weighted_minutes": 0.0
+              },
+              {
+                "checkpoint": 2,
+                "district": "桃園市大溪區",
+                "start": "2026-12-22 09:11:08+08:00",
+                "end": "2026-12-22 10:00:00+08:00",
+                "probability": 0,
+                "weighted_minutes": 0.0
+              },
+              {
+                "checkpoint": 2,
+                "district": "桃園市大溪區",
+                "start": "2026-12-22 10:00:00+08:00",
+                "end": "2026-12-22 10:22:15+08:00",
+                "probability": 0,
+                "weighted_minutes": 0.0
+              },
+              {
+                "checkpoint": 3,
+                "district": "新竹縣橫山鄉",
+                "start": "2026-12-22 10:22:15+08:00",
+                "end": "2026-12-22 11:00:00+08:00",
+                "probability": 0,
+                "weighted_minutes": 0.0
+              },
+              {
+                "checkpoint": 3,
+                "district": "新竹縣橫山鄉",
+                "start": "2026-12-22 11:00:00+08:00",
+                "end": "2026-12-22 11:33:23+08:00",
+                "probability": 0,
+                "weighted_minutes": 0.0
+              },
+              {
+                "checkpoint": 4,
+                "district": "苗栗縣獅潭鄉",
+                "start": "2026-12-22 11:33:23+08:00",
+                "end": "2026-12-22 12:00:00+08:00",
+                "probability": 0,
+                "weighted_minutes": 0.0
+              },
+              {
+                "checkpoint": 4,
+                "district": "苗栗縣獅潭鄉",
+                "start": "2026-12-22 12:00:00+08:00",
+                "end": "2026-12-22 12:44:30+08:00",
+                "probability": 0,
+                "weighted_minutes": 0.0
+              },
+              {
+                "checkpoint": 5,
+                "district": "苗栗縣卓蘭鎮",
+                "start": "2026-12-22 12:44:30+08:00",
+                "end": "2026-12-22 13:00:00+08:00",
+                "probability": 0,
+                "weighted_minutes": 0.0
+              },
+              {
+                "checkpoint": 5,
+                "district": "苗栗縣卓蘭鎮",
+                "start": "2026-12-22 13:00:00+08:00",
+                "end": "2026-12-22 13:55:38+08:00",
+                "probability": 0,
+                "weighted_minutes": 0.0
+              },
+              {
+                "checkpoint": 6,
+                "district": "臺中市北屯區",
+                "start": "2026-12-22 13:55:38+08:00",
+                "end": "2026-12-22 14:00:00+08:00",
+                "probability": 0,
+                "weighted_minutes": 0.0
+              },
+              {
+                "checkpoint": 6,
+                "district": "臺中市北屯區",
+                "start": "2026-12-22 14:00:00+08:00",
+                "end": "2026-12-22 15:00:00+08:00",
+                "probability": 0,
+                "weighted_minutes": 0.0
+              },
+              {
+                "checkpoint": 6,
+                "district": "臺中市北屯區",
+                "start": "2026-12-22 15:00:00+08:00",
+                "end": "2026-12-22 15:06:45+08:00",
+                "probability": 0,
+                "weighted_minutes": 0.0
+              },
+              {
+                "checkpoint": 7,
+                "district": "南投縣國姓鄉",
+                "start": "2026-12-22 15:06:45+08:00",
+                "end": "2026-12-22 16:00:00+08:00",
+                "probability": 0,
+                "weighted_minutes": 0.0
+              },
+              {
+                "checkpoint": 7,
+                "district": "南投縣國姓鄉",
+                "start": "2026-12-22 16:00:00+08:00",
+                "end": "2026-12-22 16:17:53+08:00",
+                "probability": 0,
+                "weighted_minutes": 0.0
+              },
+              {
+                "checkpoint": 8,
+                "district": "南投縣仁愛鄉",
+                "start": "2026-12-22 16:17:53+08:00",
+                "end": "2026-12-22 17:00:00+08:00",
+                "probability": 0,
+                "weighted_minutes": 0.0
+              },
+              {
+                "checkpoint": 8,
+                "district": "南投縣仁愛鄉",
+                "start": "2026-12-22 17:00:00+08:00",
+                "end": "2026-12-22 17:29:00+08:00",
+                "probability": 0,
+                "weighted_minutes": 0.0
+              }
+            ]
+          },
+          {
+            "departure": "2026-12-22 09:00:00+08:00",
+            "arrival": "2026-12-22 18:29:00+08:00",
+            "exposure_minutes": null,
+            "peak_precipitation_mm": null,
+            "missing_minutes": 0,
+            "status": "late_arrival",
+            "slices": []
+          },
+          {
+            "departure": "2026-12-22 10:00:00+08:00",
+            "arrival": "2026-12-22 19:29:00+08:00",
+            "exposure_minutes": null,
+            "peak_precipitation_mm": null,
+            "missing_minutes": 0,
+            "status": "late_arrival",
+            "slices": []
+          },
+          {
+            "departure": "2026-12-22 11:00:00+08:00",
+            "arrival": "2026-12-22 20:29:00+08:00",
+            "exposure_minutes": null,
+            "peak_precipitation_mm": null,
+            "missing_minutes": 0,
+            "status": "late_arrival",
+            "slices": []
+          }
+        ],
+        "best_departures": [
+          "2026-12-22 07:00:00+08:00",
+          "2026-12-22 08:00:00+08:00"
+        ],
+        "source": "Open-Meteo 逐時預報",
+        "retrieved": "2026-12-21 00:04:06.108755+08:00",
+        "arrive_by": "2026-12-22 18:00:00+08:00"
+      }
+    },
+    {
+      "clock": "2026-12-21T00:04:06.111683+08:00",
+      "status": "ok",
+      "error_code": "",
+      "answer": "取樣點最高逐時降水機率為 0%（臺北市中正區）。 取樣點最高陣風為 47.2 km/h（桃園市大溪區）。 取樣點氣溫約 2–22.2 °C。",
+      "trip": {
+        "origin": "臺北車站",
+        "destination": "武嶺",
+        "depart": "2026-12-22 08:00:00+08:00",
+        "focus": "全部",
+        "date_hint": "2026-12-22"
+      },
+      "elapsed_ms": 1405,
+      "route": {
+        "origin": "臺北車站（臺北市）",
+        "destination": "武嶺（南投縣仁愛鄉）",
+        "km": 288.737,
+        "seconds": 34140.378,
+        "source": "Valhalla／OpenStreetMap（一般機車）"
+      },
+      "weather": {
+        "rows": [
+          {
+            "checkpoint": {
+              "lat": 25.047892,
+              "lon": 121.516257,
+              "km": 0.0,
+              "seconds": 0.0,
+              "district": "臺北市中正區"
+            },
+            "eta": "2026-12-22 08:00:00+08:00",
+            "hour_start": "2026-12-22 08:00:00+08:00",
+            "hour_end": "2026-12-22 09:00:00+08:00",
+            "temperature": 17.0,
+            "probability": 0,
+            "precipitation": 0.0,
+            "gust": 41.0
+          },
+          {
+            "checkpoint": {
+              "lat": 24.919210475606445,
+              "lon": 121.29197684052734,
+              "km": 36.092125,
+              "seconds": 4267.54725,
+              "district": "桃園市大溪區"
+            },
+            "eta": "2026-12-22 09:11:08+08:00",
+            "hour_start": "2026-12-22 09:00:00+08:00",
+            "hour_end": "2026-12-22 10:00:00+08:00",
+            "temperature": 17.4,
+            "probability": 0,
+            "precipitation": 0.0,
+            "gust": 47.2
+          },
+          {
+            "checkpoint": {
+              "lat": 24.719670862552984,
+              "lon": 121.12089922020846,
+              "km": 72.18425,
+              "seconds": 8535.0945,
+              "district": "新竹縣橫山鄉"
+            },
+            "eta": "2026-12-22 10:22:15+08:00",
+            "hour_start": "2026-12-22 10:00:00+08:00",
+            "hour_end": "2026-12-22 11:00:00+08:00",
+            "temperature": 20.0,
+            "probability": 0,
+            "precipitation": 0.0,
+            "gust": 15.5
+          },
+          {
+            "checkpoint": {
+              "lat": 24.57906007023883,
+              "lon": 120.9400473842935,
+              "km": 108.276375,
+              "seconds": 12802.641749999999,
+              "district": "苗栗縣獅潭鄉"
+            },
+            "eta": "2026-12-22 11:33:23+08:00",
+            "hour_start": "2026-12-22 11:00:00+08:00",
+            "hour_end": "2026-12-22 12:00:00+08:00",
+            "temperature": 21.3,
+            "probability": 0,
+            "precipitation": 0.0,
+            "gust": 15.8
+          },
+          {
+            "checkpoint": {
+              "lat": 24.33410985903127,
+              "lon": 120.8064003494202,
+              "km": 144.3685,
+              "seconds": 17070.189,
+              "district": "苗栗縣卓蘭鎮"
+            },
+            "eta": "2026-12-22 12:44:30+08:00",
+            "hour_start": "2026-12-22 12:00:00+08:00",
+            "hour_end": "2026-12-22 13:00:00+08:00",
+            "temperature": 20.2,
+            "probability": 0,
+            "precipitation": 0.0,
+            "gust": 14.8
+          },
+          {
+            "checkpoint": {
+              "lat": 24.181491754315655,
+              "lon": 120.7233159824488,
+              "km": 180.46062500000002,
+              "seconds": 21337.736249999998,
+              "district": "臺中市北屯區"
+            },
+            "eta": "2026-12-22 13:55:38+08:00",
+            "hour_start": "2026-12-22 13:00:00+08:00",
+            "hour_end": "2026-12-22 14:00:00+08:00",
+            "temperature": 22.2,
+            "probability": 0,
+            "precipitation": 0.0,
+            "gust": 14.4
+          },
+          {
+            "checkpoint": {
+              "lat": 24.02298332405465,
+              "lon": 120.84593113689736,
+              "km": 216.55275,
+              "seconds": 25605.283499999998,
+              "district": "南投縣國姓鄉"
+            },
+            "eta": "2026-12-22 15:06:45+08:00",
+            "hour_start": "2026-12-22 15:00:00+08:00",
+            "hour_end": "2026-12-22 16:00:00+08:00",
+            "temperature": 21.2,
+            "probability": 0,
+            "precipitation": 0.0,
+            "gust": 22.7
+          },
+          {
+            "checkpoint": {
+              "lat": 24.011420068964064,
+              "lon": 121.11820366787583,
+              "km": 252.644875,
+              "seconds": 29872.830749999997,
+              "district": "南投縣仁愛鄉"
+            },
+            "eta": "2026-12-22 16:17:53+08:00",
+            "hour_start": "2026-12-22 16:00:00+08:00",
+            "hour_end": "2026-12-22 17:00:00+08:00",
+            "temperature": 17.7,
+            "probability": 0,
+            "precipitation": 0.0,
+            "gust": 9.4
+          },
+          {
+            "checkpoint": {
+              "lat": 24.137142,
+              "lon": 121.276135,
+              "km": 288.737,
+              "seconds": 34140.378,
+              "district": "南投縣仁愛鄉"
+            },
+            "eta": "2026-12-22 17:29:00+08:00",
+            "hour_start": "2026-12-22 17:00:00+08:00",
+            "hour_end": "2026-12-22 18:00:00+08:00",
+            "temperature": 2.0,
+            "probability": 0,
+            "precipitation": 0.0,
+            "gust": 40.3
+          }
+        ],
+        "source": "Open-Meteo 逐時預報",
+        "retrieved": "2026-12-21 00:04:07.513929+08:00"
+      },
+      "trace": [
+        {
+          "階段": "User Input",
+          "內容": "明天 08:00"
+        },
+        {
+          "階段": "Decision",
+          "內容": "沿用本次對話的路線。依出發時間重算 ETA 並查詢預報。"
+        },
+        {
+          "階段": "Tool Call",
+          "內容": "get_weather",
+          "出發時間": "2026-12-22T08:00:00+08:00",
+          "檢查點": 9
+        },
+        {
+          "階段": "Observation",
+          "內容": "Open-Meteo 逐時預報回傳 9 個檢查點。",
+          "缺值點": 0,
+          "HTTP": [
+            {
+              "服務": "Open-Meteo",
+              "嘗試": 1,
+              "結果": 200
+            }
+          ]
+        },
+        {
+          "階段": "Decision",
+          "內容": "取樣點最高逐時降水機率為 0%（臺北市中正區）。 取樣點最高陣風為 47.2 km/h（桃園市大溪區）。 取樣點氣溫約 2–22.2 °C。"
+        },
+        {
+          "階段": "Final",
+          "內容": "取樣點最高逐時降水機率為 0%（臺北市中正區）。 取樣點最高陣風為 47.2 km/h（桃園市大溪區）。 取樣點氣溫約 2–22.2 °C。",
+          "狀態": "ok"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+F01 PASS 指定時間
+F02 PASS 補出發時刻
+F03 PASS 補終點
+F04 PASS 延後兩小時
+F05 PASS 追問陣風
+F06 PASS 單程跨午夜
+F07 PASS 無抵達期限
+F08 PASS 18 時前抵達
+F09 PASS 壓線抵達
+F10 PASS 無準時方案
+F11 PASS 跨日抵達期限
+F12 PASS 尾段不足一個間隔
+F13 PASS 準時方案缺機率
+F14 PASS 部分行程超出預報
+F15 PASS 單程末段超出預報
+F16 PASS 候選超過九個
+F17 PASS 不存在的期限
+F18 PASS 部分陣風缺值
+F19 PASS 預報兩次逾時
+F20 PASS 模型截短地名
+20/20 PASS
